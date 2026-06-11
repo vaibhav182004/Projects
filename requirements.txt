@@ -1,0 +1,2 @@
+# No external dependencies; tkinter is part of the Python stdlib on most systems
+# If your system lacks tkinter, install the appropriate package (e.g., python3-tk)
